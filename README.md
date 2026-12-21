@@ -1,0 +1,2 @@
+# staticWeb
+placeholder webpage
